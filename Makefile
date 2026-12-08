@@ -108,9 +108,7 @@ publish: release
 	                               --draft --prerelease --title "$(VERSION)-beta" --notes-file release-notes.md
 
 debug: build
-# 	$(CLI) --config ./workdir/cards.conf load-acl ./workdir/cards.tsv
-# 	$(CLI) --config ./workdir/cards.conf get-acl  ./workdir/x.tsv
-	$(CLI) --config ./workdir/cards.conf set-listener 423187757 192.168.1.125:60001
+	$(CLI) --config ./workdir/uhppoted.conf --bind "0.0.0.0:40000" get-device 405419896
 
 irl: build
 	$(CLI) set-time            423187757
